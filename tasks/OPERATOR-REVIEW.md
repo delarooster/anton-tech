@@ -1,6 +1,6 @@
 # Operator review
 
-The checklist of things only a person can do: human-only merges (deploy/CI, branding), checks a
+The checklist of things only a person can do: human-only merges (deploy/CI, branding, published posts), checks a
 story could not run without the operator's environment or credentials, and decisions the
 loop stopped for. Work top to bottom and tick items off. Remove ticked items in the next
 docs pull request; the file stays.

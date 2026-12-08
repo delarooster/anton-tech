@@ -5,7 +5,8 @@
 
 ## Description
 
-What this stream delivers and why it matters.
+The site itself: theme, branding, build, dependencies and CI for www.anton-tech.com. Posts
+are not here; they arrive from the private writing repo (D-003).
 
 ## Inventory
 

@@ -1,6 +1,6 @@
 # REVIEWS
 
-Verdicts from the verifier (`none`). One file per pull request at
+Verdicts from the verifier (`pr-judge`). One file per pull request at
 `~/.local/state/pr-verdicts/anton-tech/pr-<N>.md`, **outside every checkout**, overwritten on re-judgment. The
 closeout commit copies each into `tasks/archive/reviews/`. This directory holds only this
 README.
@@ -30,3 +30,6 @@ not evidence of what was asserted.
 Mutation evidence is only real if the green half is real. Restore with
 `git checkout -- <file>`, or `touch` the file after an `mv` restore: `mv` keeps the backup's
 older mtime and incremental builds skip the recompile.
+
+**Post pull requests:** their verdicts are archived in the private writing repo, never in
+this public repo. A post verdict can quote private source material.

@@ -7,7 +7,7 @@ not every harness follows imports.
 
 | Path | Setup | Build | Test | Lint | Typecheck | E2E |
 |---|---|---|---|---|---|---|
-| . | hugo mod get | hugo --gc --minify | hugo --gc --minify --panicOnWarning --printPathWarnings -d "$(mktemp -d)" |  |  |  |
+| . |  | hugo --gc --minify | hugo --gc --minify --panicOnWarning --printPathWarnings -d "$(mktemp -d)" |  |  |  |
 
 ## Comments
 
@@ -31,8 +31,8 @@ Do not match surrounding comment density.
 - No agent edits `tasks/` in the main checkout. `tasks/` changes ride a branch's closeout
   commit; verdicts live outside the repo, see `tasks/reviews/README.md`.
 - Mark a pull request draft only because it is a draft. CI does not read draft status.
-- Human-only categories, which always wait for a person to merge: deploy/CI, branding. A story
+- Human-only categories, which always wait for a person to merge: deploy/CI, branding, published posts. A story
   declares its own with a `**Categories:**` header.
-- Local stack policy: `none` (`ask`: no agent starts the stack without the operator's
-  go-ahead). Stop it only with `none`, never a volume-deleting variant.
+- Local stack policy: `none`. This is a static site with no local stack.
+- No pull request CI exists yet: run the Test command before opening a pull request.
 - Git write operations require an explicit command, except inside a `/story-loop` dispatch.

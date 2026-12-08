@@ -39,7 +39,7 @@ with `loop-state.sh adapter-check tasks/story-loop.md`.
 | Model tiers | implementer=standard verifier=standard filer=light |
 | Implementer agent | story-implementer |
 | Closeout by | orchestrator |
-| Full runs at | ci |
+| Full runs at | implementer worktree: run the Test command before opening the pull request (no PR CI yet) |
 
 ## Commands
 
@@ -67,6 +67,8 @@ base, forge, commands and merge policy. A story's `**Repo:**` header names one r
   `tasks/` only. Nothing edits `tasks/` in the main checkout.
 - **Depth is measured even when uncapped.** When a story touches a file an ancestor in the
   chain already touched, say so in the pull request body and the log row.
+- **Post verdicts stay private.** A verdict on a post pull request is archived in the writing
+  repo, never in `tasks/archive/reviews/` here.
 - **Shared environments are seeded add-only.** No seed clears or rewrites data it did not add.
 
 ## Log format
