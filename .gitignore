@@ -5,3 +5,5 @@ resources/
 
 # Editor
 .vscode/
+# story-loop scratch: per-checkout, not durable state (6_completed is the ledger)
+tasks/loop-log.md
