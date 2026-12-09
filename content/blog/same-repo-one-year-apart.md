@@ -6,7 +6,9 @@ prev: blog/docker_private_azdo_feeds.md
 next: /
 ---
 
-We had this idea for a marketplace app we're building. It's a double marketplace where one party needs to connect to the other, the standard story of "this is the Uber for X" or "this is the Airbnb for Y". It's not a bad idea, but ultimately it's just an idea.
+The agents are a bottleneck. They suck at providing value in the unknown. I'm a different kind of bottleneck: I need sleep, I need food, I need context. The method is understanding how both of us operate and suiting each one's needs. So I automate whatever is causing me pain today and whatever is holding the agents up, and I spend my time judging the outcome, refining the process, and staying honed in on a result that's useful to someone. Everything else I direct instead of implementing by hand.
+
+Here's the evidence. We had this idea for a marketplace app we're building. It's a double marketplace where one party needs to connect to the other, the standard story of "this is the Uber for X" or "this is the Airbnb for Y". It's not a bad idea, but ultimately it's just an idea.
 
 We were building it by hand, but also using AI, and pretty much as a spicy autocomplete with maybe a little bit of intern usage. We didn't really know what we were doing besides speeding up how fast we could iterate and giving the mundane tasks to the bots. So, useful, yet not terribly effective, at least not meaningfully so, besides being a multiplier.
 
@@ -16,6 +18,6 @@ At some point in early 2026, roughly April or May, I realized the work I'd been 
 
 We didn't go up 180x in that time. It was the method. Method, in our own terms, is: what can I automate? What are the mundane, annoying, frustrating parts that no one else can do? Then I check in, I stay involved, I push things along. A backlog that's really unfettered the process helps too, and so does doing the thing I absolutely hate doing, which is reviewing somebody else's code and making sure it adheres to the standards and protocols we care about.
 
-So what's the lesson? I don't know, other than I'm lazy and I friggin' hate doing stupid stuff, because it's annoying, it's no fun, and it's exhausting. As I work I'm constantly asking what I can remove from my day that both speeds me up and takes away the parts I find the least value in. Boring isn't worthless. Creating tickets, reviewing pull requests, the monotonous work everyone has had to do is valuable and necessary, and I automate it because I'm not terribly interested in spending my time on it, not because it doesn't matter. Freeing that up lets me focus on the value producing parts.
+So what's the lesson? I don't know, other than I'm lazy and I friggin' hate doing stupid stuff, because it's annoying, it's no fun, and it's exhausting. Boring isn't worthless. The chores (tickets, reviews) are valuable and necessary, and I automate them because I don't want to spend my time on them, not because they don't matter.
 
 Automate more, maximize laziness, deal with the pain of today.
