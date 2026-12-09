@@ -8,7 +8,7 @@ next: /
 
 The agents are a bottleneck. They suck at providing value in the unknown. I'm a different kind of bottleneck: I need sleep, I need food, I need context. The method is understanding how both of us operate and suiting each one's needs. So I automate whatever is causing me pain today and whatever is holding the agents up, and I spend my time judging the outcome, refining the process, and staying honed in on a result that's useful to someone. Everything else I direct instead of implementing by hand.
 
-Here's the evidence. We had this idea for a marketplace app we're building. It's a double marketplace where one party needs to connect to the other, the standard story of "this is the Uber for X" or "this is the Airbnb for Y". It's not a bad idea, but ultimately it's just an idea.
+We had this idea for a marketplace app we're building. It's a double marketplace where one party needs to connect to the other, the standard story of "this is the Uber for X" or "this is the Airbnb for Y". It's not a bad idea, but ultimately it's just an idea.
 
 We were building it by hand, but also using AI, and pretty much as a spicy autocomplete with maybe a little bit of intern usage. We didn't really know what we were doing besides speeding up how fast we could iterate and giving the mundane tasks to the bots. So, useful, yet not terribly effective, at least not meaningfully so, besides being a multiplier.
 
