@@ -3,7 +3,10 @@
 toc: false
 ---
 
-![Anton Tech Logo](/images/anton_tech_logo.svg)
+<div class="hx-flex hx-justify-center">
+  <img src="/images/anton_tech_logo.svg" alt="Anton Tech Logo" class="hx-block dark:hx-hidden">
+  <img src="/images/anton_tech_dark_logo.svg" alt="Anton Tech Logo" class="hx-hidden dark:hx-block">
+</div>
 
 ## Explore
 
